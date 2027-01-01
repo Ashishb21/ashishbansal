@@ -256,7 +256,7 @@ form.cf button{ justify-self:start; border:0; cursor:pointer; font-family:var(--
 form.cf button[disabled]{ opacity:.6; cursor:wait }
 .fstatus{ font-size:14.5px; font-weight:600; min-height:1.2em } .fstatus.ok{ color:var(--teal) } .fstatus.err{ color:var(--accent) }
 .fnote{ font-size:12.5px; color:var(--muted) }
-dialog#lb{ border:0; padding:0; background:transparent; max-width:94vw; max-height:94vh; overflow:visible }
+dialog#lb{ position:fixed; inset:0; margin:auto; border:0; padding:0; background:transparent; max-width:94vw; max-height:94vh; overflow:visible }
 dialog#lb::backdrop{ background:rgba(20,18,16,.86) }
 #lb video{ display:block; max-width:92vw; max-height:88vh; border-radius:8px; background:#000 } #lb video[hidden], #lb img[hidden]{ display:none }
 #lb img{ display:block; max-width:92vw; max-height:88vh; width:auto; height:auto; border-radius:8px; box-shadow:0 30px 60px -20px rgba(0,0,0,.7) }
